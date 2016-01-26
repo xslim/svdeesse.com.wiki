@@ -6,5 +6,5 @@ Writing in progress, replicating structure of http://sailing.mit.edu/wiki/index.
 [[Systems Descriptions]]
 
 ## Other notes
-[[Lazyjacks]]
-[[Dock lines]]
+- [[Lazyjacks]]
+- [[Dock lines]]
