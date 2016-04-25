@@ -1,0 +1,5 @@
+- Main: 28m²
+- Genoa: 50m²
+- Jib
+- Storm Jib: 18m²
+- Spinnaker: 95m²
