@@ -44,6 +44,20 @@
 - Airtronic
   - Webasto ?
 
+## Headliner
+- redo insulation
+- new headliner
+
+## Rigging !
+- Measure
+- Order
+
+## Deck
+- watertight hatches
+- antislip ?
+- lifelines
+
+
 ## Electronics:
 - New VHF
 - New EPIRB
