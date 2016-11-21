@@ -1,22 +1,37 @@
 
 ## Heads
 - New toilet
-- New thruholes
+  - remove closet
+  - mock up placement
+  - purchase toilet
 - Black water tank
+  - mock
+  - know exact position, dimension and size
+- New thruholes
 
 ## Bilge
 - Install bilge pumps
+  - 1 auto diaphragm
+  - 1 auto small
+  - 2 big
+  - 1 outside manual
+  - 1 inside manual - need to buy
+  - 1 crash pump
 - Install new bilge pump hoses
+  - decide on routing
+  - new holes ?
+  - diverter valves ?
 - Install diaphragm bilge pump
 
 ## Engine 
 - Full check
 
 ## Lifting boat
+- March - April ?
 - Replace all thruholes
 - Replace anodes
 - New thruhole for toilet
-
+- New paint?
 
 ## Galley
 - Clean the water tank
@@ -32,3 +47,4 @@
 - New VHF
 - New EPIRB
 - Autopilot
+  - 3k$
