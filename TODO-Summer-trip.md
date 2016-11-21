@@ -23,6 +23,7 @@
   - new holes ?
   - diverter valves ?
 - Install diaphragm bilge pump
+- Clean bilges
 
 ## Engine 
 - Full check
