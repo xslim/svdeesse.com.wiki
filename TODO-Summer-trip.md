@@ -58,8 +58,10 @@
 - lifelines
 
 
-## Electronics:
+## Electronics ant stuff:
 - New VHF
 - New EPIRB
 - Autopilot
   - 3k$
+- Liferaft
+  - Check or New
