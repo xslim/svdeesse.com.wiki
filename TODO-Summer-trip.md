@@ -2,6 +2,7 @@
 ## Heads
 - New toilet
   - remove closet
+  - removing the floor ! - drill out 
   - mock up placement
   - purchase toilet
 - Black water tank
