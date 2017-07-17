@@ -8,3 +8,24 @@ Genoa 150% | 540 sq ft  | 50m² |
 Jib        | 360 sq ft  | 33m² |
 Storm Jib  | 190 sq ft  | 18m² |
 Spinnaker  | 1020 sq ft | 95m² |
+
+## Sail plan
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
+
+| Measurment | Imperial, ft  | Metric, m |
+---|---|---|
+J  | 15.5 | 4.7 |
+I  | 49 | 14.9 |
+E  | 13 | 4 |
+P  | 43 | 13 |
+Jy | 10.5 | 3.2 |
+Iy | 33 | 10 |
+
+From Wikipedia:
+- J - The base of the foretriangle measured along the deck from the forestay pin to the front of the mast.
+- I - The height measured along the front of mast from the jib halyard to the deck.
+- E - The foot length of the mainsail along the boom.
+- P - The luff length of the mainsail measured along the aft of the mast from the top of the boom to the highest point that the mainsail can be hoisted at the top of the mast.
+- Jy - J for Staysail
+- Iy - I for Staysail
