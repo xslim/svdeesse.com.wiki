@@ -1,13 +1,14 @@
 
 ## Sails
 
-|  |   | |
+| Sail | SA ft² | SA m² |
 ---|---|---|
-Main       | 300 sq ft  | 28m² |
-Genoa 150% | 540 sq ft  | 50m² |
-Jib        | 360 sq ft  | 33m² |
-Storm Jib  | 190 sq ft  | 18m² |
-Spinnaker  | 1020 sq ft | 95m² |
+Main       | 300 | 28 |
+Genoa 150% | 540 | 50 |
+Jib        | 360 | 33 |
+Storm Jib  | 190 | 18 |
+Spinnaker  | 1020 | 95 |
+SA (Fore)  | 660 | 61 |
 
 ## Sail plan
 
