@@ -13,4 +13,4 @@ Writing in progress, replicating structure of
 
 - [[ISAF]]
 
-- [[Sails]]
+- [[Rig & Sails]]
