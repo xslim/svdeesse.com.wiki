@@ -1,4 +1,6 @@
 
+![](http://data.orc.org/public/WPub.dll/Plans/90880.jpg)
+
 ## Sails
 
 | Sail | SA ft² | SA m² |
