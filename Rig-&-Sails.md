@@ -15,6 +15,9 @@ Storm Jib  | 190 | 18 |
 Spinnaker  | 1020 | 95 |
 SA (Fore)  | 660 | 61 |
 
+### Spinnaker
+- Tri-radial - operating range of 70° to 160° of the wind.
+
 ## Sail plan
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
