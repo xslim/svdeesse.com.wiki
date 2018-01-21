@@ -7,7 +7,6 @@ Reference:
 
 ## Introduction
 
-
 This manual has been compiled to help you to operate your craft with safety and pleasure. It contains details of the craft; the equipment supplied or fitted, its systems and information on their operation. Please read it carefully, and familiarize yourself with the craft before using it.
 
 This owner's manual is not a course on boating safety or seamanship. If this is your first craft, or if you are changing to a type of craft you are not familiar with, for your own comfort and safety, please ensure that you obtain handling and operating experience before “assuming command” of the craft. Your dealer or national sailing federation or yacht club will be pleased to advise you of local sea schools, or competent instructors.
@@ -147,6 +146,23 @@ Maximum recommended number of persons: 6 _according to ISO 14946 and ISO 12217_
 **Warning:** Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
 
 ### Loading
+
+The maximum recommended load includes the weight of all persons onboard, all provisions and personal effects, any equipment not included in the light craft mass, cargo (if any) and all consumable liquids (water, fuel, etc.).
+
+| | Weight, kg |
+| --- | --- |
+The number of persons at 75 kg each | 450
+Provisioning & personal effects | 900
+Stores, spare gear and cargo | 500
+Life raft | 50
+Other small boats carried aboard | 70
+Margin for future additions | 500
+**Maximum recommended load** | ???
+Water in fixed tanks | 420
+Fuel in fixed tanks | 220
+**Maximum total load** | ???
+
+The total weight of liquids, when all permanently installed tanks are full, is 660 kg.
 
 **Warning:** When loading the craft, never exceed the maximum recommended load. Always load the craft carefully and distribute loads appropriately to maintain design trim (approximately level). Avoid placing heavy weights high up.
 
