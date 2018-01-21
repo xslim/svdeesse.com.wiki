@@ -47,11 +47,15 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 - Headroom: 1.85
 
 ### Mass of the craft
+- ref: ISO 8666, ISO 14946
 
-- Light craft condition: 8000 (9000) (ISO 8666)
-- (Ballast) : 3360
-- Maximum recommended load[^2]: ISO 14946
-- Fully loaded condition
+                             | Metric, kg | Imperial, lbs
+ ---                         | ---  | ---
+Light craft condition        | 8000 | ?
+Maximum recommended load[^2] | 3000 | ?
+Fully loaded condition     | 11.90 | 39.04
+Displacement | 9000 | ?
+Ballast | 3360 | ?
 
 [^2]: See section loading.
 
@@ -61,13 +65,13 @@ main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dime
 Abbr |                   | Metric, m | Imperial, ft
 --- | ---                | ---   | ---
 Lmax | Maximum length     | 12.00 | 39.37
-Lh  | Lenght of hull     | 11.90 | 39.04
+Lh   | Lenght of hull     | 11.90 | 39.04
+B    | Beam               | 3.85  | 12.63
 LOA | Length over all    | 12.00 | 39.37
 LOD | Length over deck   | 11.90 | 39.04
 LWL | Length water line  | 9.20  | 30.18
-B   | Beam               | 3.85  | 12.63
-    | Draft              | 1.90  | 6.23
-    | Vertical clearance | 18.00 | 59.06
+
+
 
 ### Drafts
 - Maximum height (air draft), in the light craft condition: 18 m (59 ft)
