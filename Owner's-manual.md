@@ -33,15 +33,44 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 > If safety labels are used, their meaning shall be explained in the owner's manual, according to Table 1. Annex A specifies examples of this information. It may be modified accordingly to suit the particular craft.
 
 ## General information and craft data
-- manufacturer: 
+
+### Manufacturer
 - model: Valencin 39
+
+### Mass of the craft
+
+- Light craft condition: ISO 8666
+- (Ballast)
+- Maximum recommended load[^2]: ISO 14946
+- Fully loaded condition
+
+[^2]: See section loading.
+
+### Main dimensions of the craft
+main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dimensions given; these dimensions shall be in accordance with ISO 8666:2002;
+
+### Tank capacities
+
+Tank                | Capacity, l | Location                  | Filling position
+-                   |-            |-                          |-
+Diesel tank (upper) | 100 ?       | Midship, under cockpit    | Midship, in cockpit
+Diesel tank (lower) | 100 ?       | Midship, under cabin sole | filled from upper tank
+Fresh water tank    | 300 ?       | Under sattee SB             | Midship SB
+Fresh water tank    | 300 ?       | Under sattee PS             | filled from SB tank
+Black water tank    | 60          | Aft ship SB             | Midship SB
+
+**Caution:** Not all the fuel and water tank should be used due to trim and loading of the vessel. A 20 % reserve should be kept.
+
+_Builder's plate — Part of the information is given on the builder's plate affixed on the craft. A full explanation of this information is given in the relevant sections of this manual._
+
+## Certification and design category
+
 - craft design category: A
 
 Category A: This craft is designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights[^wave height] of 4 m and above (see Note 1 below), and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
 
 [^wave height]: The significant wave height is the mean height of the highest one-third of the waves, which approximately corresponds to the wave height estimated by an experienced observer. Some waves will be double this height.
 
-## Certification and design category
 
 ## Information connected with the risk of flooding and stability
 ### Openings in the hull
@@ -59,3 +88,11 @@ c) Advice on keeping portlights, windows, washboards, doors, hatches or ventilat
 - Routine survey and maintenance instructions.
 
 **SAFETY PRECAUTION — Check the function of all bilge pumps at regular intervals. Clear pump inlets from debris. If seacocks are fitted in the fore and aft peak bulkheads, they shall be kept closed and shall only be opened to let water drain into the main bilges.**
+
+## Risk of fire or explosion
+
+## Maintenance
+
+## Symbols and safety warnings
+
+## Annexes
