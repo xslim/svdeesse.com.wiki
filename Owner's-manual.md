@@ -51,9 +51,9 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 
 |                            | Metric, kg | Imperial, lbs
 | ---                        | ---  | ---
-Light craft condition        | 8000 | ?
-Maximum recommended load[^2] | 3000 | ?
-Fully loaded condition     | 11.90 | 39.04
+Light craft condition        | 8000 / 9000 ? | ?
+Maximum recommended load[^2] | ??? | ?
+Fully loaded condition     | ? | ?
 Displacement | 9000 | ?
 Ballast | 3360 | ?
 
@@ -145,6 +145,10 @@ This craft is designed to operate in winds that may exceed wind force 8 (Beaufor
 Maximum recommended number of persons: 6 _according to ISO 14946 and ISO 12217_
 
 **Warning:** Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
+
+### Loading
+
+**Warning:** When loading the craft, never exceed the maximum recommended load. Always load the craft carefully and distribute loads appropriately to maintain design trim (approximately level). Avoid placing heavy weights high up.
 
 ## Information connected with the risk of flooding and stability
 ### Openings in the hull
