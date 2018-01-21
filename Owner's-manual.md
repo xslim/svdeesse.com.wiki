@@ -153,19 +153,34 @@ Maximum recommended number of persons: 6 _according to ISO 14946 and ISO 12217_
 ## Information connected with the risk of flooding and stability
 ### Openings in the hull
 
-a) Location of seacocks and through-hull fittings, by a plan, sketch or any convenient means.
-b) Advice on keeping seacocks, cockpit drains, bungs and other opening/closing devices in the hull closed or open, as appropriate, to minimize the risk of flooding. If necessary, operating instructions for any such devices.
-c) Advice on keeping portlights, windows, washboards, doors, hatches or ventilation openings closed when appropriate, e.g. in rough weather or at planing speeds. If necessary, provide operating instructions.
+Through hull fittings | Location of seacock
+--- | ---
+Main engine cooling water intake | Under cabin floor in Aft PS cabin
+Main engine exhaust | At transom SB
+Raw water inlet | Under saloon floor near galley
+Sink outlet | Under saloon floor near galley
+Bilge pump outlet | At transom SB
+Black water tank overboard | Behind toilet
+
+**Caution:** Keep seacocks, cockpit drains, bungs and other opening/closing devices in the hull closed or open, as appropriate, to minimize the risk of flooding.
+
+**Caution:** Keep portlights, windows, washboards, doors, hatches or ventilation openings closed when appropriate, e.g. in rough weather.
 
 ### Bilge pumps and bailing
-**WARNING — The bilge pumping system is not designed for damage control.**
+
+Location of the bilge pump | Type | Capacity, ltr/min
+--- | --- | ---
+Main bilge | Rule XXX | 200
+Engine room | Rule XXX | 200
+
+**Warning:** The bilge pumping system is not designed for damage control.
+
+**Safety precaution:** Check the function of all bilge pumps at regular intervals. Clear pump inlets from debris. If seacocks are fitted in the fore and aft peak bulkheads, they shall be kept closed and shall only be opened to let water drain into the main bilges.
 
 - ref: ISO 15083
 - Location of each bilge pump, and its capacity, as rated by the pump manufacturer.
 - Operating instructions
 - Routine survey and maintenance instructions.
-
-**SAFETY PRECAUTION — Check the function of all bilge pumps at regular intervals. Clear pump inlets from debris. If seacocks are fitted in the fore and aft peak bulkheads, they shall be kept closed and shall only be opened to let water drain into the main bilges.**
 
 ## Risk of fire or explosion
 
