@@ -51,8 +51,8 @@ main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dime
 
 ### Tank capacities
 
-Tank                | Capacity, l | Location                  | Filling position
--                   |-            |-                          |-
+Tank | Capacity, l | Location | Filling position
+ ---  | --- | --- | ---
 Diesel tank (upper) | 100 ?       | Midship, under cockpit    | Midship, in cockpit
 Diesel tank (lower) | 100 ?       | Midship, under cabin sole | filled from upper tank
 Fresh water tank    | 300 ?       | Under sattee SB             | Midship SB
