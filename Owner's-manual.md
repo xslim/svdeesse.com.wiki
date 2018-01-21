@@ -36,11 +36,14 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 
 ### Manufacturer
 - model: Valencin 39
+- built in 1985, building number 103, casco and interior built by Chantiers Carenal, Valence France
+-  built by  Constructions Navales Carenal, Valence (France).
+-  designer: Christophe Huet
 
 ### Mass of the craft
 
-- Light craft condition: ISO 8666
-- (Ballast)
+- Light craft condition: 8000 (ISO 8666)
+- (Ballast) : 3360
 - Maximum recommended load[^2]: ISO 14946
 - Fully loaded condition
 
@@ -49,14 +52,34 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 ### Main dimensions of the craft
 main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dimensions given; these dimensions shall be in accordance with ISO 8666:2002;
 
+Abbr |     | Metric, m | Imperial, ft
+--- | --- | ---  | 
+LOA | Length over all | 12.00 | 40
+LOD | Length over deck | 11.90 | 
+LWL | Length water line | 9.20 |
+B   | Beam | 3.82
+
+
+- length 12 m
+- width 3.85 m
+- depth 1.90 m
+
+### Rigging
+
+### Sails
+- main sail (1999), furling genoa (1999), stormjib (1999), spinnaker (1999), winter cover, summer cover, selftailing winches (i.a. 2 x Lewmar 46, 2 speeds).
+
+### Engine
+Perkins 4108, 48 hp, no. ED 33211U604044L, built in 1985, diesel, fuel consumption 2 liter/hour, transmission fixed propeller, intercooling, 2 x fuel tank, a total of 140 liter, tachometer, operating hours meter (4217 h), oil pressure gauge (bulb), temperature gauge, 3 blade propeller.
+
 ### Tank capacities
 
 Tank | Capacity, l | Location | Filling position
  ---  | :---: | --- | ---
-Diesel tank (upper) | 100 ?       | Midship, under cockpit    | Midship, in cockpit
-Diesel tank (lower) | 100 ?       | Midship, under cabin sole | filled from upper tank
-Fresh water tank    | 300 ?       | Under sattee SB             | Midship SB
-Fresh water tank    | 300 ?       | Under sattee PS             | filled from SB tank
+Diesel tank (upper) | 140         | Midship, under cockpit    | Midship, in cockpit
+Diesel tank (lower) | 60          | Midship, under cabin sole | filled from upper tank
+Fresh water tank    | 210         | Under sattee SB             | Midship SB
+Fresh water tank    | 210         | Under sattee PS             | filled from SB tank
 Black water tank    | 60          | Aft ship SB             | Midship SB
 
 **Caution:** Not all the fuel and water tank should be used due to trim and loading of the vessel. A 20 % reserve should be kept.
