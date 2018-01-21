@@ -41,7 +41,7 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 
 - Model: Valencin 39, Deesse
 - Design category: A
-- built in 1985, building number 103, casco and interior built by Chantiers Carenal, Valence France
+- built in 1985
 - Hull No: 102
 - Year: 1985
 - Headroom: 1.85
@@ -72,10 +72,19 @@ LOD | Length over deck   | 11.90 | 39.04
 LWL | Length water line  | 9.20  | 30.18
 
 
-
 ### Drafts
 - Maximum height (air draft), in the light craft condition: 18 m (59 ft)
 - Maximum draft, in the fully loaded condition: 1.9 m (6.3 ft)
+
+### Main propulsion
+Type of main propulsion: Sail
+
+### Engine information
+- Type: Perkins 4-108 M
+- Power: 48 hp
+- Fuel: Diesel
+- Serian number: ED 33211U604044L
+- Propeller: Fixed, 3 blade
 
 ### Sail and rigging
 
@@ -88,14 +97,12 @@ LWL | Length water line  | 9.20  | 30.18
 
 #### Rig dimensions
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
-
 Measurment | Metric, m | Imperial, ft
 ---|---|---|
 I  | 14.9 | 49
 J  | 4.7 | 15.5
 P  | 13 | 43
-E  | 4 | 13
+E  | 3.9 | 13
 Iy | 10 | 33
 Jy | 3.2 | 10.5
 
@@ -111,9 +118,6 @@ Spinnaker  | 95 | 1020
 Fore triangle Sail area  | 61 | 660
 
 - main sail (1999), furling genoa (1999), stormjib (1999), spinnaker (1999)
-
-### Engine
-Perkins 4108, 48 hp, no. ED 33211U604044L, built in 1985, diesel, fuel consumption 2 liter/hour, transmission fixed propeller, intercooling, 2 x fuel tank, a total of 140 liter, tachometer, operating hours meter (4217 h), oil pressure gauge (bulb), temperature gauge, 3 blade propeller.
 
 ### Tank capacities
 
@@ -131,12 +135,16 @@ _Builder's plate — Part of the information is given on the builder's plate aff
 
 ## Certification and design category
 
-- craft design category: A
+Design category: **A**
 
-Category A: This craft is designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights[^wave height] of 4 m and above (see Note 1 below), and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
+This craft is designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights[^wave height] of 4 m and above (see Note 1 below), and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
 
-[^wave height]: The significant wave height is the mean height of the highest one-third of the waves, which approximately corresponds to the wave height estimated by an experienced observer. Some waves will be double this height.
+**Note:** The significant wave height is the mean height of the highest one-third of the waves, which approximately corresponds to the wave height estimated by an experienced observer. Some waves will be double this height.
 
+### Maximum number of persons
+Maximum recommended number of persons: 6 _according to ISO 14946 and ISO 12217_
+
+**Warning:** Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
 
 ## Information connected with the risk of flooding and stability
 ### Openings in the hull
