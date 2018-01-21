@@ -35,14 +35,20 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 ## General information and craft data
 
 ### Manufacturer
-- model: Valencin 39
+- Designer: Christophe Huet
+- Manufacturer: Constructions Navales Carenal
+- Address: Valence, France
+
+- Model: Valencin 39, Deesse
+- Design category: A
 - built in 1985, building number 103, casco and interior built by Chantiers Carenal, Valence France
--  built by  Constructions Navales Carenal, Valence (France).
--  designer: Christophe Huet
+- Hull No: 102
+- Year: 1985
+- Headroom: 1.85
 
 ### Mass of the craft
 
-- Light craft condition: 8000 (ISO 8666)
+- Light craft condition: 8000 (9000) (ISO 8666)
 - (Ballast) : 3360
 - Maximum recommended load[^2]: ISO 14946
 - Fully loaded condition
@@ -52,22 +58,55 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 ### Main dimensions of the craft
 main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dimensions given; these dimensions shall be in accordance with ISO 8666:2002;
 
-Abbr |     | Metric, m | Imperial, ft
---- | --- | ---  | ---
-LOA | Length over all | 12.00 | 40
-LOD | Length over deck | 11.90 | 
-LWL | Length water line | 9.20 |
-B   | Beam | 3.82 |
+Abbr |                   | Metric, m | Imperial, ft
+--- | ---                | ---   | ---
+Lmax | Maximum length     | 12.00 | 39.37
+Lh  | Lenght of hull     | 11.90 | 39.04
+LOA | Length over all    | 12.00 | 39.37
+LOD | Length over deck   | 11.90 | 39.04
+LWL | Length water line  | 9.20  | 30.18
+B   | Beam               | 3.85  | 12.63
+    | Draft              | 1.90  | 6.23
+    | Vertical clearance | 18.00 | 59.06
 
+### Drafts
+- Maximum height (air draft), in the light craft condition: 18 m (59 ft)
+- Maximum draft, in the fully loaded condition: 1.9 m (6.3 ft)
 
-- length 12 m
-- width 3.85 m
-- depth 1.90 m
+### Sail and rigging
 
-### Rigging
+![](http://svdeesse.com/images/90880.png)
 
-### Sails
-- main sail (1999), furling genoa (1999), stormjib (1999), spinnaker (1999), winter cover, summer cover, selftailing winches (i.a. 2 x Lewmar 46, 2 speeds).
+#### Rig
+- Material: Aluminium
+- Stepped: Deck
+- Number of spreaders: 2
+
+#### Rig dimensions
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
+
+Measurment | Metric, m | Imperial, ft
+---|---|---|
+I  | 14.9 | 49
+J  | 4.7 | 15.5
+P  | 13 | 43
+E  | 4 | 13
+Iy | 10 | 33
+Jy | 3.2 | 10.5
+
+#### Projected sail areas
+
+Sail | Metric, m² | Imperial, ft²
+---|---|---
+Main sail  | 28 | 300
+Furling Genoa 150% | 50 | 540
+Jib 100%       | 33 | 360
+Storm Jib  | 18 | 190
+Spinnaker  | 95 | 1020
+Fore triangle Sail area  | 61 | 660
+
+- main sail (1999), furling genoa (1999), stormjib (1999), spinnaker (1999)
 
 ### Engine
 Perkins 4108, 48 hp, no. ED 33211U604044L, built in 1985, diesel, fuel consumption 2 liter/hour, transmission fixed propeller, intercooling, 2 x fuel tank, a total of 140 liter, tachometer, operating hours meter (4217 h), oil pressure gauge (bulb), temperature gauge, 3 blade propeller.
