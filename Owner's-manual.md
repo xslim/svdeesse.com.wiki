@@ -49,8 +49,8 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 ### Mass of the craft
 - ref: ISO 8666, ISO 14946
 
-                             | Metric, kg | Imperial, lbs
- ---                         | ---  | ---
+|                            | Metric, kg | Imperial, lbs
+| ---                        | ---  | ---
 Light craft condition        | 8000 | ?
 Maximum recommended load[^2] | 3000 | ?
 Fully loaded condition     | 11.90 | 39.04
