@@ -53,11 +53,11 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dimensions given; these dimensions shall be in accordance with ISO 8666:2002;
 
 Abbr |     | Metric, m | Imperial, ft
---- | --- | ---  | 
+--- | --- | ---  | ---
 LOA | Length over all | 12.00 | 40
 LOD | Length over deck | 11.90 | 
 LWL | Length water line | 9.20 |
-B   | Beam | 3.82
+B   | Beam | 3.82 |
 
 
 - length 12 m
