@@ -8,7 +8,9 @@ Sequence of Events:
 1. HELM "Prepare to reef"
 2. MAST check mast ensuring sail slides free and reefing hooks are free, report ”Ready Mast" to HELM.
 3. MAIN HALYARD ensure halyard is clear to run, remove halyard from the self tailer, report "Ready Halyard" to HELM.
+
 **NOTE: If the second reef is being set, ensure that the first reef line clutch in the boom is set before the line for first reef is taken off the winch.**
+
 4. MAST ensure the correct reef line is led fair and places necessary wraps on winch. Ensures that the reef lines are tied in correctly at the correct places. Reports "Ready" to HELM.
 5. MAINSHEET ensures vang and sheet are clear to run, takes position facing the main and reports "Ready" to HELM.
 6. Receiving "Ready" reports, HELM calls out "Take the reef" and maintains course, anticipating the boat's tendency to bear away once the main is eased.
