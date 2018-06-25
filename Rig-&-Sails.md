@@ -22,14 +22,14 @@ SA (Fore)  | 660 | 61 |
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
 
-| Measurment | Imperial, ft  | Metric, m |
+| Measurment | Imperial, ft  | Metric, mm |
 ---|---|---|
-I  | 49 | 14.9 |
-J  | 15.5 | 4.7 |
-P  | 43 | 13 |
-E  | 13 | 4 |
-Iy | 33 | 10 |
-Jy | 10.5 | 3.2 |
+I  | 49 | 14400 |
+J  | 15.5 | 4700 |
+P  | 43 | 13200 |
+E  | 13 | 3900 |
+Iy | 33 | 10000 |
+Jy | 10.5 | 3200 |
 
 
 From Wikipedia:
