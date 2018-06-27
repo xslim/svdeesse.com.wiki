@@ -17,6 +17,16 @@ SA  | 660 | 61 |
 Fore triangle  | | 34 |
 Staisail (20% SA) | | 13 |
 
+Calculations
+
+| Sail | Formula | SA m² |
+---|---|---|
+SA  | | 61 |
+Fore triangle  | | 34 |
+Staisail | 20% SA| 13 |
+Heavy weather jib | IG^2 * 13.5% | 28 |
+Storm jib | IG^2 * 5% | 10 |
+
 ### Spinnaker
 - Tri-radial - operating range of 70° to 160° of the wind.
 
