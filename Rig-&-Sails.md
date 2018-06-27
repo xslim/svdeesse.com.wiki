@@ -13,7 +13,9 @@ Genoa 150% | 540 | 50 |
 Jib        | 360 | 33 |
 Storm Jib  | 190 | 18 |
 Spinnaker  | 1020 | 95 |
-SA (Fore)  | 660 | 61 |
+SA  | 660 | 61 |
+Fore triangle  | | 34 |
+Staisail (20% SA) | | 13 |
 
 ### Spinnaker
 - Tri-radial - operating range of 70° to 160° of the wind.
