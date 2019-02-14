@@ -15,7 +15,7 @@ Storm Jib  | 190 | 18 |
 Spinnaker  | 1020 | 95 |
 SA  | 660 | 61 |
 Fore triangle  | | 34 |
-Staisail (20% SA) | | 13 |
+Staisail (20% SA) | | 13 (16 from Iy and Jy) |
 
 Calculations
 
