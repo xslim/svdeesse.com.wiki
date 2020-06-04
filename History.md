@@ -1,0 +1,6 @@
+- the engine is removed 2011/2012
+  - renewed the propellershaft
+  - the propellertube and the sterngland (now volvo penta, which does not leak and asks not much maintenance)
+  - the engine supports are renewed
+- 2014 - made changes on the skeg. 
+  - It is possible to remove the propellershaft from the backside of the boat whithout removing the whole engine
