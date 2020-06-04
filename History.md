@@ -1,6 +1,20 @@
-- the engine is removed 2011/2012
+- 2001
+  -  the standing rigging is inspected  by a rigging specialist
+  - The backstay and  the removable forestay are renewed
+- 2005
+  - mast has been off the boat for inspection
+- 2011/2012
+  - the engine is removed
   - renewed the propellershaft
   - the propellertube and the sterngland (now volvo penta, which does not leak and asks not much maintenance)
   - the engine supports are renewed
-- 2014 - made changes on the skeg. 
+  - deck was painted
+- 2013
+  - new antifouling
+- 2014 
+  - made changes on the skeg. 
   - It is possible to remove the propellershaft from the backside of the boat whithout removing the whole engine
+- 2018
+  - standing rigging completely replaced
+  - sandblasted, new bottom protection and antifouling (10 l)
+
