@@ -1,5 +1,5 @@
 - 2001
-  -  the standing rigging is inspected  by a rigging specialist
+  - the standing rigging is inspected  by a rigging specialist
   - The backstay and  the removable forestay are renewed
 - 2005
   - mast has been off the boat for inspection
@@ -11,6 +11,7 @@
   - deck was painted
 - 2013
   - new antifouling
+  - 10 liters of red antifouling Interlux 33 (International paints) specially for aluminium yachts
 - 2014 
   - made changes on the skeg. 
   - It is possible to remove the propellershaft from the backside of the boat whithout removing the whole engine
