@@ -16,3 +16,4 @@
 ## DYI repacking notes
 - 50mm repair tape from B&Q to bind the 2 parts of the container
 - Plastic packing strapping with plastic buckles to keep them together (bought online). 2 ratchet straps to compress the container.
+- Ratchet straps do a good job of compressing the liferaft to fit. Get it round the raft, tighten it up and drop it into the canister, take off straps and put on top half of canister, ratchet straps the used to close canister halfs. A mate had a four man raft in a six man canister and that really did make the job easy!
