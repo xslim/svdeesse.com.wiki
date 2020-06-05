@@ -3,7 +3,7 @@
   - The backstay and  the removable forestay are renewed
 - 2005
   - mast has been off the boat for inspection
-- 2011/2012
+- 2011
   - the engine is removed
   - renewed the propellershaft
   - the propellertube and the sterngland (now volvo penta, which does not leak and asks not much maintenance)
