@@ -34,14 +34,14 @@ Storm jib | IG^2 * 5% | 10 |
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sail_Measurements.png/283px-Sail_Measurements.png)
 
-| Measurment | Imperial, ft  | Metric, mm |
+| Measurment | Imperial, ft  | Metric, m |
 ---|---|---|
-I  | 49 | 14400 |
-J  | 15.5 | 4700 |
-P  | 43 | 13200 |
-E  | 13 | 3900 |
-I2 | 33 | 10000 |
-J2 | 10.5 | 3200 (30% of J = 3300) |
+I  | 49 | 14.4 |
+J  | 15.5 | 4.7 |
+P  | 43 | 13.2 |
+E  | 13 | 3.9 |
+I2 | 33 | 10.0 |
+J2 | 10.5 | 3.2 (30% of J = 3.3) |
 
 
 From Wikipedia:
