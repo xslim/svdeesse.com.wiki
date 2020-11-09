@@ -1,0 +1,44 @@
+= DEESSE: Owner's manual
+Taras Kalapun
+v0.1, 2019-07-01
+:doctype: book
+:toc:
+:toclevels: 4
+:sectnums:
+:chapter-label:
+:pagenums:
+:imagesdir: images
+// :front-cover-image: image:90880.png[Front Cover,570,636]
+// :front-cover-image: image:cover.png[width=1050,height=1600]
+:title-logo-image: image:90880.png[pdfwidth=4.25in,align=center]
+// :title-background-image: image:90880.png[]
+:homepage: https://svdeesse.com
+:icons: font
+
+ifdef::ebook-format[:leveloffset: -1]
+
+include::introduction.adoc[]
+
+include::specifications.adoc[]
+
+include::info.adoc[]
+
+include::safety.adoc[]
+
+include::equipment.adoc[]
+
+include::procedures.adoc[]
+
+include::damage-control.adoc[]
+
+include::risk.adoc[]
+
+include::training.adoc[]
+
+include::medical.adoc[]
+
+include::maintenance.adoc[]
+
+include::annex.adoc[]
+
+ifndef::ebook-format[include::index.adoc[]]

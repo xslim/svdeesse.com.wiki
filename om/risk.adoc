@@ -1,0 +1,59 @@
+== RISK MITIGATION & CONTROL STRATEGIES
+// == RISK & HAZARD MANAGEMENT
+=== Man Overboard Procedure (MOB)
+
+=== Abandon Ship Procedure
+
+=== Boat Handling
+
+- In severe sea conditions change course to put the bow into the seas
+- If the vessel must run with the seas, riding on the backside of the preceding wave minimizes the dangers
+
+=== Emergency Steering
+
+=== Broaching or Pooping
+
+=== Loss of Mast
+
+=== HF/VHF Radio Calls
+
+Distress:: “MAYDAY, MAYDAY, MAYDAY.” This is an International Distress signal and an
+imperative call for assistance. It is used only when a life or vessel is
+considered to be in grave and imminent danger.
+
+Mayday Relay:: used to summon help for a vessel which is either too far offshore to contact the coastguard directly,without radio capabilities or whose radio has been damaged or destroyed.
+
+Urgency:: “PAN-PAN, PAN-PAN, PAN-PAN” This is the International Urgency Signal and is used when a vessel or person is in some jeopardy but is not considered to be in grave and imminent danger.
+
+Medical emergency:: “PAN-PAN MEDICO, PAN-PAN MEDICO, PAN-PAN MEDICO” (Pronounced med-ick-oh). This is an International Urgency Signal that should be used when medical advice is needed.
+
+Safety:: “SECURITE, SECURITE, SECURITE” (Pronounced Say-cure-it-tay). This is an International Safety Signal and is a message about some aspect of navigational safety or a weather warning.
+
+.To issue a MAYDAY call on Channel 16 of your VHF radio:
+****
+. Transmit "MAYDAY, MAYDAY, MAYDAY."
+. Say "This is (name of boat three times, call letters once)."
+. Repeat once more "MAYDAY" and your vessel's name.
+. Report your location.
+. Report the nature of your emergency.
+. Report the kind of assistance needed.
+. Report the number of people on board and condition of any injured.
+. Describe the vessel and its seaworthiness.
+. Wait for a response. If there is none, repeat the message.
+****
+
+=== Vessel Running Aground
+
+=== Capsize
+
+=== Medical Assistance
+
+=== Towing
+
+=== Providing Assistance
+
+A master or individual in charge of a vessel shall render assistance to any individual found at sea in danger of being lost, so far as the master or individual in charge can do so without serious danger to the master’s or individual’s vessel or individuals on board.
+
+=== Boarding the Life-Raft
+
+=== Survival Strategies

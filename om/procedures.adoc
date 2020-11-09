@@ -1,0 +1,32 @@
+== Operating procedures
+
+=== Electrical system
+- operation and position of isolator switches
+- procedure for changing fuses and diagram indicating fuse position, type and capacity
+- requirement for ventilation of battery
+- precautions when recharging and disconnecting/reconnecting battery
+- precautions when connecting/disconnecting shore supply
+
+=== Engine
+- run engine compartment fan for prescribed time
+- ensure flow of cooling water
+- ensure that ventilation openings are clear to prevent overheating
+- precautions when refueling, e.g., no smoking and treatment of fuel spillage in boat
+- prevention of damage to fuel lines
+- avoidance of contact of flammable materials with hot engine parts
+
+=== Gas system
+- operating instructions for appliances
+- instructions for inspection of system
+- requirement that gas cylinders shall be stored only in specified lockers or housings
+- location of gas lockers or housings
+- procedure for changing gas cylinders
+- precautions to avoid contact of materials with naked flames and other hot areas
+
+=== Anchoring
+
+CAUTION: Keep the engine running during all anchoring operations to avoid discharging the batteries. In case of battery failure, perform the maneuver manually.
+
+WARNING: All windlass operations are dangerous; therefore, the anchor line shall always be clear and free; Always proceed with care and using gloves.
+
+TIP: After every trip, rinse the windlass and anchor chain with fresh water.

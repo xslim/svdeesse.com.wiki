@@ -18,12 +18,12 @@ Even when your boat is categorized for them, the sea and wind conditions corresp
 This owner's manual is not a detailed maintenance or trouble-shooting guide. In the case of difficulty, refer to the boat builder or his representative. If a maintenance manual is provided, use it for the craft's maintenance.
 Always use trained and competent people for maintenance, fixing or modifications. Modifications that may affect the safety characteristics of the craft shall be assessed, executed and documented by competent people. The boat builder cannot be held responsible for modifications that he has not approved.
 
-In some countries, a driving licence or authorization are required, or specific regulations are in force.
+In some countries, a driving license or authorization are required, or specific regulations are in force.
 Always maintain your craft properly and make allowance for the deterioration that will occur in time and as a result of heavy use or misuse of the craft.
 
 Any craft, no matter how strong it may be, can be severely damaged if not used properly. This is not compatible with safe boating. Always adjust the speed and direction of the craft to sea conditions.
 
-If your craft is fitted with a liferaft, carefully read its operating manual. The craft should have onboard the appropriate safety equipment (lifejackets, harness, etc.) according to the type of craft, weather conditions, etc. This equipment is mandatory in some countries. The crew should be familiar with the use of all safety equipment and emergency manoeuvring (man overboard recovery, towing, etc.), sailing schools and clubs regularly organize drill sessions.
+If your craft is fitted with a life raft, carefully read its operating manual. The craft should have onboard the appropriate safety equipment (lifejackets, harness, etc.) according to the type of craft, weather conditions, etc. This equipment is mandatory in some countries. The crew should be familiar with the use of all safety equipment and emergency maneuvering (man overboard recovery, towing, etc.), sailing schools and clubs regularly organize drill sessions.
 
 All persons should wear a suitable buoyancy aid (life jacket/personal floatation device) when on deck. Note that, in some countries, it is a legal requirement to wear a buoyancy aid that complies with their national regulations at all times.
 
@@ -51,12 +51,12 @@ PLEASE KEEP THIS MANUAL IN A SECURE PLACE, AND HAND IT OVER TO THE NEW OWNER WHE
 |                            | Metric, kg | Imperial, lbs
 | ---                        | ---  | ---
 Light craft condition        | 8000 / 9000 ? | ?
-Maximum recommended load[^2] | ??? | ?
+Maximum recommended load | ??? | ?
 Fully loaded condition     | ? | ?
 Displacement | 9000 | ?
 Ballast | 3360 | ?
 
-[^2]: See section loading.
+
 
 ### Main dimensions of the craft
 main dimensions of the craft: LH, BH, Lmax, Bmax, and the definition of the dimensions given; these dimensions shall be in accordance with ISO 8666:2002;
@@ -82,7 +82,7 @@ Type of main propulsion: Sail
 - Type: Perkins 4-108 M
 - Power: 48 hp
 - Fuel: Diesel
-- Serian number: ED 33211U604044L
+- Serial number: ED 33211U604044L
 - Propeller: Fixed, 3 blade
 
 ### Sail and rigging
@@ -90,13 +90,13 @@ Type of main propulsion: Sail
 ![](http://svdeesse.com/images/90880.png)
 
 #### Rig
-- Material: Aluminium
+- Material: Aluminum
 - Stepped: Deck
 - Number of spreaders: 2
 
 #### Rig dimensions
 
-Measurment | Metric, m | Imperial, ft
+Measurement | Metric, m | Imperial, ft
 ---|---|---|
 I  | 14.9 | 49
 J  | 4.7 | 15.5
@@ -116,7 +116,7 @@ Storm Jib  | 18 | 190
 Spinnaker  | 95 | 1020
 Fore triangle Sail area  | 61 | 660
 
-- main sail (1999), furling genoa (1999), stormjib (1999), spinnaker (1999)
+- main sail (1999), furling genoa (1999), storm jib (1999), spinnaker (1999)
 
 ### Tank capacities
 
@@ -124,8 +124,8 @@ Tank | Capacity, l | Location | Filling position
  ---  | :---: | --- | ---
 Diesel tank (upper) | 140         | Midship, under cockpit    | Midship, in cockpit
 Diesel tank (lower) | 60          | Midship, under cabin sole | filled from upper tank
-Fresh water tank    | 210         | Under sattee SB             | Midship SB
-Fresh water tank    | 210         | Under sattee PS             | filled from SB tank
+Fresh water tank    | 210         | Under settee SB             | Midship SB
+Fresh water tank    | 210         | Under settee PS             | filled from SB tank
 Black water tank    | 60          | Aft ship SB             | Midship SB
 
 **Caution:** Not all the fuel and water tank should be used due to trim and loading of the vessel. A 20 % reserve should be kept.
@@ -136,14 +136,14 @@ _Builder's plate — Part of the information is given on the builder's plate aff
 
 Design category: **A**
 
-This craft is designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights[^wave height] of 4 m and above (see Note 1 below), and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
+This craft is designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights of 4 m and above (see Note 1 below), and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
 
 **Note:** The significant wave height is the mean height of the highest one-third of the waves, which approximately corresponds to the wave height estimated by an experienced observer. Some waves will be double this height.
 
 ### Maximum number of persons
 Maximum recommended number of persons: 6 _according to ISO 14946 and ISO 12217_
 
-**Warning:** Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
+**WARNING:** Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
 
 ### Loading
 
@@ -164,7 +164,7 @@ Fuel in fixed tanks | 220
 
 The total weight of liquids, when all permanently installed tanks are full, is 660 kg.
 
-**Warning:** When loading the craft, never exceed the maximum recommended load. Always load the craft carefully and distribute loads appropriately to maintain design trim (approximately level). Avoid placing heavy weights high up.
+**WARNING:** When loading the craft, never exceed the maximum recommended load. Always load the craft carefully and distribute loads appropriately to maintain design trim (approximately level). Avoid placing heavy weights high up.
 
 ## Information connected with the risk of flooding and stability
 ### Openings in the hull
@@ -189,7 +189,7 @@ Location of the bilge pump | Type | Capacity, ltr/min
 Main bilge | Rule XXX | 200
 Engine room | Rule XXX | 200
 
-**Warning:** The bilge pumping system is not designed for damage control.
+**WARNING:** The bilge pumping system is not designed for damage control.
 
 **Safety precaution:** Check the function of all bilge pumps at regular intervals. Clear pump inlets from debris. If seacocks are fitted in the fore and aft peak bulkheads, they shall be kept closed and shall only be opened to let water drain into the main bilges.
 

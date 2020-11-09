@@ -1,0 +1,60 @@
+== EQUIPMENT CARRIED ON VESSEL
+=== Life Raft
+
+=== Grab bag
+=== Lifebuoys
+=== Dan-Buoy
+=== Navigation Lights
+=== Personal Floatation Devices (PFD’s)
+=== Tethers
+=== Jack Lines & Strong Points
+=== Heaving Line
+=== Flares
+=== Medical Kit
+=== Emergency Position Indicating Radio Beacon (EPIRB)
+=== Personal Locator Beacon (PLB)
+=== Flashlights
+=== Navigation lights
+=== Tools
+=== Engine Spares
+
+=== Fire Extinguishers
+- 3 Dry powder fire extinguishers (total weight of 5 kg)
+- Position and operation of fire-fighting equipment
+- For portable fire extinguishers, details of recommended type and capacity
+
+- Located within easy reach and away from possible fire.
+
+.Classes of fire
+[cols="^1,3,6", frame=none, grid=rows]
+|===
+
+| A | Ash    | common combustibles (wood, paper)
+| B | Boil   | flammable liquids (oil, grease, gasoline)
+| C | Cable  | electrical
+| D | Danger | flammable metals (magnesium, zinc)
+|===
+
+
+
+=== Fire Blankets
+
+=== HF Marine Radios
+=== VHF Hand Held Radios.
+=== LPG Stove
+=== Storage
+=== Sails
+
+=== Engine
+* Type: Perkins 4-108 M
+* Power: 48 hp
+* Fuel: Diesel
+* Serial number: ED 33211U604044L
+* Propeller: Fixed, 3 blade
+
+=== Drinking Water
+=== Emergency Steering
+=== Anchors
+=== Toilet and sea sickness
+=== Towing
+=== Batteries

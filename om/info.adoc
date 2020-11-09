@@ -1,0 +1,141 @@
+== General information
+
+_Builder's plate -- Part of the information is given on the builder's plate affixed on the craft. A full explanation of this information is given in the relevant sections of this manual._
+
+* Design category: *A*:
+
+Designed to operate in winds that may exceed wind force 8 (Beaufort scale) and in significant wave heights of 4 m and above, and is largely self-sufficient. Abnormal conditions such as hurricanes are excluded. Such conditions may be encountered on extended voyages, for example across oceans, or inshore when unsheltered from the wind and waves for several hundred nautical miles.
+
+*Note:* The significant wave height is the mean height of the highest one-third of the waves, which approximately corresponds to the wave height estimated by an experienced observer. Some waves will be double this height.
+
+* Maximum recommended number of persons: *6* _according to ISO 14946 and ISO 12217_
+
+WARNING: Do not exceed the maximum recommended number of persons. Regardless of the number of persons on board, the total weight of persons and equipment must never exceed the maximum recommended load. Always use the seats/seating spaces provided.
+
+=== Loading
+
+The maximum recommended load includes the weight of all persons onboard, all provisions and personal effects, any equipment not included in the light craft mass, cargo (if any) and all consumable liquids (water, fuel, etc.).
+
+|===
+
+| The number of persons at 75 kg each | 450 kg
+| Provisioning & personal effects | 900 kg
+| Stores, spare gear and cargo | 500 kg
+| Life raft | 40 kg
+| Other small boats carried aboard | 70 kg
+| Margin for future additions | 500 kg
+| *Maximum recommended load* | 2460 kg
+| Water in fixed tanks | 430 kg
+| Fuel in fixed tanks | 230 kg
+| *Maximum total load* | 3120 kg
+|===
+
+The maximum recommended load includes only the items as mentioned above.
+
+The total weight of liquids, when all permanently installed tanks are full, is 660 kg.
+
+WARNING: When loading the craft, never exceed the maximum recommended load. Always load the craft carefully and distribute loads appropriately to maintain design trim (approximately level). Avoid placing heavy weights high up.
+
+
+=== Sail and rigging
+
+image::90880.png[]
+
+
+* Material: Aluminum
+* Stepped: Deck
+* Number of spreaders: 2
+
+.Rig dimensions
+[frame=none, grid=rows, options="unbreakable"]
+|===
+| Measurement | Metric, m | Imperial, ft
+
+| I  | 14.9 | 49
+| J  | 4.7  | 15.5
+| P  | 13   | 43
+| E  | 3.9  | 13
+| Iy | 10   | 33
+| Jy | 3.2  | 10.5
+|===
+
+==== Standing rigging
+
+image::standing-rigging.png[Standing rigging,400]
+
+[cols="1,4,1,1,1,1", frame=none, grid=rows, options="unbreakable"]
+|===
+|   | Designation       | Nbr | Type | D, mm  | Length, m
+
+| 1 | V1 Uppers         | 2   | 1x19 | 10     | 14
+| 2 | D2 Intermediate   | 2   | 1x19 | 8      | 10
+| 3 | D1 Fore lower     | 2   | 1x19 | 10     | 4
+| 4 | D1 Aft lower      | 2   | 1x19 | 10     | 4
+| 5 | Forestay          | 1   | 1x19 | 10     | 15569
+| 6 | Backstay          | 1   | 1x19 | 10     | 15
+|   | Inner forestay    | 1   | 1x19 | 8      |
+|   | Staysail          | 1   | HMPE | 10     | 10
+|   | Running backstays | 1   | HMPE | 8      |
+|===
+
+==== Sails
+
+.Projected sail areas
+[frame=none, grid=rows, options="unbreakable"]
+|===
+| Sail | Metric, m² | Imperial, ft²
+
+| Main sail          | 28 | 300
+| Furling Genoa 150% | 50 | 540
+| Jib 100%           | 33 | 360
+| Storm Jib          | 18 | 190
+| Spinnaker          | 95 | 1020
+| Fore triangle Sail area | 61 | 660
+|===
+
+* main sail (1999), furling genoa (1999), storm jib (1999), spinnaker (1999)
+
+
+== Information connected with the risk of flooding and stability
+
+=== Openings in the hull
+
+|===
+| Through hull fittings | Location of seacock
+
+| Main engine cooling water intake  | Under cabin floor in Aft PS cabin
+| Main engine exhaust               | At transom SB
+| Raw water inlet                   | Under saloon floor near galley
+| Sink outlet                       | Under saloon floor near galley
+| Bilge pump outlet                 | At transom SB
+| Black water tank overboard        | Under sink in toilet
+|===
+
+CAUTION: Keep seacocks, cockpit drains, bungs and other opening/closing devices in the hull closed or open, as appropriate, to minimize the risk of flooding.
+
+CAUTION: Keep port lights, windows, washboards, doors, hatches or ventilation openings closed when appropriate, e.g. in rough weather.
+
+=== Bilge pumps and bailing
+
+|===
+| Location of the bilge pump | Type | Capacity, ltr/min
+
+| Main bilge
+| Rule XXX
+| 200
+
+| Engine room
+| Rule XXX
+| 200
+|===
+
+All compartments are equipped with a floating switch which activates the pumps and/or gives an alarm signal at the navigation station. These electrical pumps can either operate automatically through a floating switch or be switched on manually at the PLC main panel.
+
+CAUTION: Check the function of all bilge pumps at regular intervals. Clear pump inlets from debris. If seacocks are fitted in the fore and aft peak bulkheads, they shall be kept closed and shall only be opened to let water drain into the main bilges.
+
+WARNING: The bilge pumping system is not designed for damage control.
+
+* ref: ISO 15083
+* Location of each bilge pump, and its capacity, as rated by the pump manufacturer.
+* Operating instructions
+* Routine survey and maintenance instructions.

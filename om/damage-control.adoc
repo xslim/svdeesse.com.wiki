@@ -1,0 +1,76 @@
+== DAMAGE CONTROL
+
+=== Fire Procedure
+
+- Turn off the supply - gas, petrol, or diesel.
+- Physically remove nearby materials that may combust
+- Position the boat so the fire is downwind
+- Aim extinguisher at the base of the fire and sweep side to side
+
+.FIRE
+****
+Find:: location and size of fire
+Inform:: raise alarm to skipper, make distress call
+Restrict:: remove air supply, shut off fuel supply, maneuver vessel to minimize wind effect
+Extinguish:: (use appropriate fire extinguisher, set up watch in case fire starts again, if unable to control abandon vessel
+****
+
+[horizontal]
+P:: Pull pin
+A:: Aim at base of fire
+S:: Squeeze handle
+S:: Sweep side to side
+
+
+
+
+// The engine compartment includes an aperture to inject the extinguishing agent without opening the normal access hatch.
+
+Steps to be taken in case of fire in the engine compartment:
+- Stop the engine
+- Switch off power and shut the fuel supply
+- Inject the extinguishing agent through the aperture
+- Wait a minute
+- Open the access hatch for access to repairs
+
+
+=== Flooding
+
+- Locate the water ingress and try to stop it or slow it down
+
+==== Tools
+
+- Conical soft plugs, sized for boat’s seacocks.
+- Softwood wedges
+- Bicycle inner tubing
+- Manila twine
+- Sheet rubber
+- Hatchet
+- Hammer
+- Screwdriver
+- C Clamps
+- Small hand saw
+- flashlights
+- hose clamps
+- Water impervious material, sections of discarded survival suits or rain gear
+
+==== Small Hull Breach
+
+- Pound wedges into the breach with a hammer
+- Soft wood wedges are easiest to split with a hatched for filling small spaces
+- The wedges may be sawed off at the base to prevent inadvertent removal
+- Put some kind of stuffing into a crack first. This will provide a much better watertight seal
+
+==== Fothering (collision mat)
+In case source of the water ingress may not be easily accessible from the interior of the vessel
+
+- position a sail, tarpaulin over the hole
+
+==== Chafed Hose
+
+- Wrap the bicycle inner tubing or Rescue Tape tightly around a chafed hose
+
+==== Damaged Through Hull Fitting
+
+- Pound the cone tightly into the through hull fitting to stop the flooding
+- Add bicycle inner tube around the plug and fitting to strengthen

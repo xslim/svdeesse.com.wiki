@@ -1,0 +1,53 @@
+== Specification
+
+//frame=topbot
+[cols="^1,<6,^1,^1", frame=none, grid=rows]
+|===
+
+| L~max~ | Maximum length (LOA)  | 12.00 m | 39.37 ft
+| L~H~  | Length of hull (LOD)   | 11.90 m | 39.04 ft
+| L~WL~ | Waterline length (LWL) | 9.20 m | 30.18 ft
+| B~H~ | Beam of the hull        | 3.85 m | 12.63 ft
+| | | |
+| m~LCC~ | Light craft mass | 8500 kg |
+|  | Ballast | 3360 kg |
+| m~MTL~ | Maximum recommended load.footnote:[see section loading] | |
+| | | |
+| T | Draught | 1.9 m | 6.3 ft
+| H~a~ | Air draught | 18 m | 59 ft
+| F | Freeboard |  |
+
+|===
+
+.Tank capacities
+[cols="24,^12,32,32", frame=none, grid=rows]
+|===
+| Tank | Capacity | Location | Filling position
+
+| Diesel tank (upper) | 140 l | Midship, under cockpit | Midship, in cockpit
+| Diesel tank (lower) | 60 l  | Midship, under cabin sole | filled from upper tank
+| Diesel Day tank     | 20 l  | Midship, on top of engine | filled from lower tank
+| Fresh water tank    | 210 l | Under settee SB | Midship SB
+| Fresh water tank    | 210 l | Under settee PS | filled from SB tank
+| Black water tank    | 60 l  | Aft ship SB | Midship SB
+|===
+
+CAUTION: Not all the fuel and water tank should be used due to trim and loading of the vessel. A 20 % reserve should be kept.
+
+* Designer: Christophe Huet
+* Manufacturer: Constructions Navales Carenal
+* Model: Valencin 39
+
+
+<<<
+
+[cols="5,5", frame=none, grid=rows]
+|===
+
+| Name of boat | DEESSE
+| Owner's name | Taras Kalapun
+| Hull number | 102
+| Built year | 1985
+| Engine | Perkins 4-108M
+| Engine serial number | ED 33211U604044L
+|===
